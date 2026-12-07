@@ -334,6 +334,7 @@ This is the resulting image, out.png:
 As you see, the implementation is working perfectly. The difference in image is imperceptible and we recover the original message. We can also verify if the encoder and the decoder work independently by running them separately.
 
 main.rs:
+
 First, we run the encoder to generate the encoded image, commenting out the decoder.
 ```rust
 use image::ImageReader;
@@ -377,10 +378,10 @@ warning: `lsb` (bin "lsb") generated 1 warning
      Running `target/debug/lsb`
 Input password:
 pass
-⏱  Command took: 5.483s
 ```
 
 main.rs:
+
 Then we run the decoder, commenting out the encoder.
 ```rust
 use image::ImageReader;
@@ -443,6 +444,7 @@ This confirms that the encoded image contains all the information required for d
 
 This program isn't just limited to messages. We can make the program encode a script and then run the recovered script.
 Let's take a Python script:
+
 script.py:
 ```python
 def fibonacci(n):
@@ -458,6 +460,7 @@ fibonacci(20)
 This script prints the first 20 Fibonacci numbers.
 
 Encode this script into our image:
+
 main.rs:
 ```rust
 use image::ImageReader;
@@ -490,7 +493,7 @@ Now, we run the program and then make the python interpreter run the recovered s
      Running `target/debug/lsb`
 Input password:
 Input the password:
-0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 %                        ⏱  Command took: 4.800s
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181
 ```
 
 ```txt
