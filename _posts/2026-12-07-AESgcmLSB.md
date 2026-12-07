@@ -285,7 +285,7 @@ message.txt:
 Hello. You are reading the embedded message.
 ```
 ## The image where we will encode
- ==🔴TODO== add image
+ ![Saturn.png]({{ '/assets/image/AESgcmLSB/Saturn.png' | relative_url }})
  
 ## Implementation
 main.rs:
@@ -328,7 +328,8 @@ Message:
 Hello. You are reading the embedded message.
 ```
 This is the resulting image, out.png:
-==🔴 ADD image==
+
+![out.png]({{ '/assets/image/AESgcmLSB/out.png' | relative_url }})
 
 As you see, the implementation is working perfectly. The difference in image is imperceptible and we recover the original message. We can also verify if the encoder and the decoder work independently by running them separately.
 
