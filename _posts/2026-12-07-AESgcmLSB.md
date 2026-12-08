@@ -280,7 +280,7 @@ Finally, we decrypt and authenticate the extracted cipher text using the AES-256
 
 # Testing the code
 ## The message we are going to encode
-message.txt:
+**message.txt**:
 ```txt
 Hello. You are reading the embedded message.
 ```
@@ -288,7 +288,7 @@ Hello. You are reading the embedded message.
  ![Saturn.png]({{ '/assets/image/AESgcmLSB/Saturn.png' | relative_url }})
  
 ## Implementation
-main.rs:
+**main.rs**:
 ```rust
 use image::ImageReader;
 use std::{
@@ -333,7 +333,7 @@ This is the resulting image, out.png:
 
 As you see, the implementation is working perfectly. The difference in image is imperceptible and we recover the original message. We can also verify if the encoder and the decoder work independently by running them separately.
 
-main.rs:
+**main.rs**:
 
 First, we run the encoder to generate the encoded image, commenting out the decoder.
 ```rust
@@ -380,7 +380,7 @@ Input password:
 pass
 ```
 
-main.rs:
+**main.rs**:
 
 Then we run the decoder, commenting out the encoder.
 ```rust
@@ -445,7 +445,7 @@ This confirms that the encoded image contains all the information required for d
 This program isn't just limited to messages. We can make the program encode a script and then run the recovered script.
 Let's take a Python script:
 
-script.py:
+**script.py**:
 ```python
 def fibonacci(n):
     a, b = 0, 1
@@ -461,7 +461,7 @@ This script prints the first 20 Fibonacci numbers.
 
 Encode this script into our image:
 
-main.rs:
+**main.rs**:
 ```rust
 use image::ImageReader;
 use std::{
