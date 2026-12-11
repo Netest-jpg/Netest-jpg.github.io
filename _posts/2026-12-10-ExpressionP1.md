@@ -141,10 +141,7 @@ pub const KW_RAD: u64 = keyword_hash(b"Rad");
 
 It uses a `while` loop because `for` loops can't be used in `const fn`. Since it calls the same `update()` as the tokenizer, the two always produce the same result for the same name. This is what lets the parser compare a token's hash with a keyword constant.
 
-Two things to know:
-
-- **Collisions:** two different names could, in theory, have the same 64-bit hash. For the few dozen keywords here that is extremely unlikely, but the program doesn't check for it.
-- **Where to change things:** to change _how_ names are hashed, edit `hash.rs`. To change _which_ names are recognized, edit the keyword constants in `parser.rs`.
+**Collisions:** two different names could, in theory, have the same 64-bit hash. For the few dozen keywords here that is extremely unlikely, but the program doesn't check for it.
 
 ## Lexer:
 
