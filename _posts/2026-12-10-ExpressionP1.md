@@ -68,7 +68,6 @@ edition = "2024"
 
 [dependencies]
 dhat = { version = "0.3.3", optional = true }
-fast-float2 = "0.2"
 zmij = "1"
 
 [dev-dependencies]
@@ -158,7 +157,7 @@ Although we can read this as a perfectly legible mathematical expression, to a c
 A token can have many variants, each representing different things.
 
 ```rust
-#[derive(Clone, Debug, PartialEq)]
+#[derive(Clone, Copy, Debug, PartialEq)]
 pub enum Token {
     Number { start: u32, end: u32 },
     Variable { start: u32, end: u32, hash: u64 },
