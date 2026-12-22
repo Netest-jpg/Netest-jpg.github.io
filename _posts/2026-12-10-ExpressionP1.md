@@ -34,7 +34,8 @@ main (program loop)
 │
 ├── angles
 ├── settings
-└── pending
+├── pending
+└── session
       │
       ▼
     lexer  ◄────┐
