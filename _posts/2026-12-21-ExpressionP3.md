@@ -11,9 +11,10 @@ The parser gives us a tree. Some of its leaves are numbers and constants, but ot
 
 Both questions are handled in `variables.rs` by one structure: `VariableValues`.
 
-|Structure|Purpose|Each entry holds|
-|---|---|---|
-|`VariableValues`|The distinct variables in an expression and their current bindings|`(hash, Option<f64>)`|
+Each entry inside `VariableValues` holds:
+```txt
+(hash, Option<f64>)
+```
 
 A variable is identified by its FNV-1a `hash` (see Part 1), not by storing its name as text. The parser's `Node::Variable` still carries source offsets, but this module no longer stores those offsets. When the program needs to display a variable name, it must obtain the relevant source information from the expression/parser context.
 
