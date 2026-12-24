@@ -309,9 +309,12 @@ These functions implement:
 
 $$ \sec(x) = \frac{1}{\cos(x)} $$
 
+
 $$ csc(x)=\frac{1}{\sin(x)} $$
 
+
 $$ \cot(x)=\frac{\cos(x)}{\sin(x)} $$
+
 
 ####  **The** `eval_angle()` **helper**:
 
@@ -442,8 +445,13 @@ Node::Coth(a) => domain(
 Their mathematical definitions are:
 
 $$ \operatorname{sech}(x)=\frac{1}{\cosh(x)} $$
+
+
 $$ \operatorname{csch}(x)=\frac{1}{\sinh(x)} $$
+
+
 $$ \operatorname{coth}(x)=\frac{1}{\tanh(x)} $$
+
 
 ## Inverse hyperbolic functions:
 
