@@ -1,14 +1,9 @@
-
+{% if page.mathjax %}
 <script>
   window.MathJax = {
     tex: {
-      inlineMath: [
-        ['\\(', '\\)']
-      ],
-      displayMath: [
-        ['$$', '$$'],
-        ['\\[', '\\]']
-      ],
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
       processEscapes: true,
       tags: 'ams'
     },
@@ -21,7 +16,7 @@
   };
 </script>
 
-<script
-  defer
+<script defer
   src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
 </script>
+{% endif %}
