@@ -336,7 +336,7 @@ fn eval_angle(
             fn_rad(evaluate(arena, *inner, vars)?)
         }
 
-        _ => fn_rad(evaluate(arena, index, vars)?),
+        _ => fn_deg(evaluate(arena, index, vars)?),
     };
 
     domain(value, "Trig function is undefined at this angle")
@@ -345,17 +345,17 @@ fn eval_angle(
 
 The function checks the argument node:
 
-| Argument node  | Function used         |
-| -------------- | --------------------- |
-| `Node::Deg`    | Degree-based function |
-| `Node::Rad`    | Radian-based function |
-| Any other node | Radian-based function |
+| Argument node | Function used         |
+| ------------- | --------------------- |
+| `Node::Deg`   | Degree-based function |
+| `Node::Rad`   | Radian-based function |
+| Fall Back     | Degree-based function |
 
 The result is passed through `domain()` so undefined trigonometric operations return errors.
 
 For example, division by zero in `tan`, `sec`, `csc`, or `cot` produces a non-finite result and is rejected.
 
-==🔴TODO: write a note on the fallback branch==
+***Note: Fallback branch (`_ => fn_deg(...)`) handles angles that are not explicitly marked with Deg or Rad. It applies the degree-based function, ensuring that unmarked angles default to degrees, consistent with the rest of the program. Explicitly marked angles continue to use their specified units.***
 
 ## Inverse trigonometric functions
 
@@ -977,9 +977,11 @@ if root.abs() > ROOT_TOL
 
 This is useful for symmetric equations such as:
 
-\[ x^2=9 \]
+```txt
+x^2=9
+```
 
-The first root may be \(3\). The solver then checks whether \(-3\) also satisfies the equation.
+The first root may be `3`. The solver then checks whether `-3` also satisfies the equation.
 
 If both values are valid, both are returned.
 
