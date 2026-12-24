@@ -308,7 +308,9 @@ Node::Cot(a) => eval_angle(
 These functions implement:
 
 $$ \sec(x) = \frac{1}{\cos(x)} $$
+
 $$ csc(x)=\frac{1}{\sin(x)} $$
+
 $$ \cot(x)=\frac{\cos(x)}{\sin(x)} $$
 
 ####  **The** `eval_angle()` **helper**:
@@ -545,7 +547,7 @@ log_3(27) = 3
 
 A valid logarithm requires:
 
-\[ b>0,\qquad b\ne1,\qquad x>0 \]
+$$ b>0,\qquad b\ne1,\qquad x>0 $$
 
 Rust's `log(b)` method calculates the logarithm of `x` using `b` as its base.
 
