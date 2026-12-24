@@ -1,0 +1,27 @@
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [
+        ['\\(', '\\)']
+      ],
+      displayMath: [
+        ['$$', '$$'],
+        ['\\[', '\\]']
+      ],
+      processEscapes: true,
+      tags: 'ams'
+    },
+    options: {
+      skipHtmlTags: [
+        'script', 'noscript', 'style',
+        'textarea', 'pre', 'code'
+      ]
+    }
+  };
+</script>
+
+<script
+  defer
+  src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+</script>
