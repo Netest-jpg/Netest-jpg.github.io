@@ -102,17 +102,17 @@ in `VariableValues`.
 
 For example, suppose `VariableValues` contains:
 
-  Hash      value
-  --------- -----------
-  hash(x)   Some(5.0)
+| Hash    | value     |
+| ------- | --------- |
+| hash(x) | Some(5.0) |
 
 Evaluating `x + 2` retrieves `5.0` and results in `7.0`.
 
 Suppose `x` was unbound instead:
 
-  Hash      value
-  --------- -------
-  hash(x)   None
+| Hash    | value |
+| ------- | ----- |
+| hash(x) | None  |
 
 Evaluating `x + 2` results in:
 
@@ -345,17 +345,11 @@ Node::Cot(a) => eval_angle(
 
 These functions implement:
 
-$$
-\\sec(x)=\\frac{1}{\\cos(x)}
-$$
+$$ sec(x) = \frac{1}{cos(x)} $$
 
-$$
-\\csc(x)=\\frac{1}{\\sin(x)}
-$$
+$$ csc(x)=\frac{1}{\sin(x)} $$
 
-$$
-\\cot(x)=\\frac{\\cos(x)}{\\sin(x)}
-$$
+$$ \cot(x)=\frac{\cos(x)}{\sin(x)} $$
 
 ### The `eval_angle()` helper
 
@@ -490,15 +484,15 @@ Node::Coth(a) => domain(
 Their mathematical definitions are:
 
 $$
-\\operatorname{sech}(x)=\\frac{1}{\\cosh(x)}
+\operatorname{sech}(x)=\frac{1}{\cosh(x)}
 $$
 
 $$
-\\operatorname{csch}(x)=\\frac{1}{\\sinh(x)}
+\operatorname{csch}(x)=\frac{1}{\sinh(x)}
 $$
 
 $$
-\\operatorname{coth}(x)=\\frac{1}{\\tanh(x)}
+\operatorname{coth}(x)=\frac{1}{\tanh(x)}
 $$
 
 ## Inverse hyperbolic functions
@@ -559,7 +553,7 @@ Node::Ln(a) => domain(
 Calculates the natural logarithm:
 
 $$
-\\ln(x)=\\log_e(x)
+\ln(x)=\log_e(x)
 $$
 
 The input must be greater than zero.
@@ -576,7 +570,7 @@ Node::Log(a) => domain(
 Calculates the base-10 logarithm:
 
 $$
-\\log(x)=\\log_{10}(x)
+\log(x)=\log_{10}(x)
 $$
 
 ### Logarithm with an arbitrary base
@@ -609,7 +603,7 @@ log_3(27)   = 3
 A valid logarithm requires:
 
 $$
-b>0,\\qquad b\\ne1,\\qquad x>0
+b>0,\qquad b\ne1,\qquad x>0
 $$
 
 Rust's `log(b)` method calculates the logarithm of `x` using `b` as its
